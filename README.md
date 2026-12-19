@@ -23,7 +23,7 @@
 
 * **Profession**: 💻 Software Engineer
 * **Current Work**:
-  * 📘💻 PhD student in Computer Science at the Federico Santa Maria Technical University, Chile. Researching Machine Learning applied to Software Engineering.
+  * 📘💻 PhD Candidate in Computer Science at the Federico Santa Maria Technical University, Chile. Researching Machine Learning applied to Software Engineering.
 
 ### More About Me:
 * 🌍 I am a Cuban 🇨🇺 living in Chile 🇨🇱.
